@@ -1,0 +1,13 @@
+{
+  "positionX": "left",
+  "widgets": [
+    "mpris",
+    "notifications"
+  ],
+  "widget-config": {
+    "mpris": {
+      "image-size": 96,
+      "image-radius": 12
+    }
+  }
+}

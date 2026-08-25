@@ -1,0 +1,25 @@
+Config(
+  // Position on screen
+  x: Fraction(0.5),       // horizontal center
+  y: Fraction(0.3),       // 30% from top
+
+  width: Fraction(0.3),   // 30% of screen width
+
+  // Behavior
+  hide_icons: false,
+  ignore_exclusive_zones: false,
+  layer: Overlay,          // Overlay, Top, Bottom, Background
+  hide_plugin_info: false,
+  close_on_click: false,
+  show_results_immediately: false,
+  max_entries: None,       // or Some(10) to limit
+
+  // Plugins to load (order matters for priority)
+  plugins: [
+    "libapplications.so",
+    "libsymbols.so",
+    "librink.so",
+    "libshell.so",
+    "libwebsearch.so",
+  ],
+)
