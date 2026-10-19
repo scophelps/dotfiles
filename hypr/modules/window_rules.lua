@@ -8,24 +8,37 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	match = { class = "^(md.obsidian.Obsidian)$" },
-	opacity = "0.95 0.9",
-})
-
-hl.window_rule({
 	match = { class = "Minecraft\\* \\d*\\.\\d\\.\\d*" },
 	workspace = "special:minecraft silent",
 	fullscreen = true,
 })
 
+-- Moves PrismLauncher loading screens to a special workspace to hide them
 hl.window_rule({
-	match = { class = "org.prismlauncher.PrismLauncher" },
+	match = {
+		-- Matches all Prism Launcher windows
+		class = "org.prismlauncher.PrismLauncher",
+		-- Excludes the launcher itself and other useful windows
+		title = "negative:^(Prism Launcher|Console).*$",
+	},
 	workspace = "special:loading silent",
 	no_focus = true,
 })
 
+-- Fixes cursor being able to move off screen even when in fullscreen games, specifically for when switching to special:minecraft
 hl.window_rule({
-	-- Ignore maximize requests from all apps. You'll probably like this.
+	match = { content = "game", fullscreen = true },
+	confine_pointer = true,
+})
+
+-- Hides empty Ubisoft window when that appears when launching Ubisoft games
+hl.window_rule({
+	name = "hide-ubisoft",
+	match = { title = "^$", class = "negative:transmission-gtk" },
+	workspace = "special:ubisoft silent",
+})
+
+hl.window_rule({
 	name = "suppress-maximize-events",
 	match = { class = ".*" },
 

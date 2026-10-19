@@ -1,0 +1,32 @@
+@import "catppuccin-mocha.css";
+
+window#waybar {
+  background-color: @bg0;
+  color: @fg;
+}
+
+#workspaces {
+  color: @bg;
+}
+
+#workspaces button {
+  background-color: @bg2;
+  color: transparent;
+}
+
+#workspaces button.active {
+  background-color: @green;
+}
+
+#clock {
+  color: @green;
+}
+
+.modules-left {
+  color: @green;
+}
+
+#custom-power {
+  color: @red;
+}
+

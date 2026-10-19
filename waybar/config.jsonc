@@ -4,6 +4,7 @@
     "modules-left": [
         "pulseaudio",
         "custom/spotify",
+    "custom/cava"
     ],
     "modules-center": [
         "hyprland/workspaces"
@@ -63,7 +64,11 @@
     "on-click": "vpntoggle.sh",
     "return-type": "json",
     "interval": 5
-}, "custom/spotify": {
+},"custom/cava": {
+    "exec": "~/.config/waybar/cava.sh",
+    "format": "{}",
+  },
+  "custom/spotify": {
     "tooltip": false,
     "format": "  {}%  ",
     "signal": 8,

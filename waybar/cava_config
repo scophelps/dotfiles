@@ -1,0 +1,17 @@
+[general]
+bars = 12
+framerate = 30
+autosens = 1
+overshoot = 20
+
+[input]
+method = pipewire
+source = auto
+# For PipeWire (most current Arch setups), pulse via pipewire-pulse works fine.
+# If you use pipewire directly: method = pipewire
+
+[output]
+method = raw
+raw_target = /dev/stdout
+data_format = ascii
+ascii_max_range = 7

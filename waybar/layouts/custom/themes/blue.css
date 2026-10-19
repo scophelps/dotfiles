@@ -1,0 +1,47 @@
+@define-color bg0 #141414;
+@define-color bg1 #212121;
+@define-color bg2 #282828;
+@define-color fg0 #6c7086;
+@define-color fg1 #7f849c;
+@define-color fg2 #585b70;
+@define-color red #B33951;
+@define-color blue #5493d8;
+@define-color green #C3E991;
+@define-color light-blue #6dcfe8;
+
+window#waybar {
+  background-color: @bg0;
+}
+
+#workspaces {
+  color: @bg0;
+}
+
+#workspaces button {
+  background-color: @bg1;
+  color: transparent;
+}
+
+#workspaces button.active {
+  background-color: @blue;
+}
+
+#clock {
+  color: @blue;
+}
+
+#pulseaudio {
+  color: @blue;
+}
+
+#custom-power {
+  color: @red;
+}
+
+#custom-spotify {
+  color: @green;
+}
+
+#custom-cava {
+  color: @green;
+}

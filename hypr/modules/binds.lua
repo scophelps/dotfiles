@@ -14,7 +14,7 @@ hs.config({ num_workspaces = 5, persistent_workspaces = true })
 local terminal = "kitty"
 local fileManager = "nautilus"
 local menu = "rofi -show drun"
-local browser = "librewolf"
+local browser = "firefox"
 
 ---------------------
 ---- KEYBINDINGS ----
@@ -34,6 +34,7 @@ hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("claude-desktop"))
 hl.bind(mainMod .. " + M", hl.dsp.workspace.toggle_special("minecraft"))
 hl.bind(mainMod .. " + CONTROL + S", hl.dsp.exec_cmd("steam"))
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("anki"))
 
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("~/.config/waybar/scripts/launch.sh"))
 
@@ -60,8 +61,10 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 
 -- Brightness control
-hl.bind(mainMod .. " + SHIFT + up", hl.dsp.exec_cmd("brightup.sh"))
-hl.bind(mainMod .. " + SHIFT + down", hl.dsp.exec_cmd("brightdown.sh"))
+hl.bind(mainMod .. " + SHIFT + CONTROL + up", hl.dsp.exec_cmd("brightup.sh"))
+hl.bind(mainMod .. " + SHIFT + CONTROL + down", hl.dsp.exec_cmd("brightdown.sh"))
+hl.bind(mainMod .. " + SHIFT + down", hl.dsp.exec_cmd("brightchange.sh - 25"))
+hl.bind(mainMod .. " + SHIFT + up", hl.dsp.exec_cmd("brightchange.sh + 25"))
 
 -- Fullscreen
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
