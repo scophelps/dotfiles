@@ -99,5 +99,6 @@ hl.config({
 hl.config({
 	scrolling = {
 		fullscreen_on_one_column = true,
+		wrap_swapcol = false,
 	},
 })

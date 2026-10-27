@@ -36,8 +36,6 @@ hl.bind(mainMod .. " + M", hl.dsp.workspace.toggle_special("minecraft"))
 hl.bind(mainMod .. " + CONTROL + S", hl.dsp.exec_cmd("steam"))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("anki"))
 
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("~/.config/waybar/scripts/launch.sh"))
-
 -- Screenshots
 hl.bind("F1", hl.dsp.exec_cmd("grimblast save area"))
 hl.bind("SHIFT + F1", hl.dsp.exec_cmd("grimblast copy area"))
@@ -50,6 +48,12 @@ hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down", hl.dsp.focus({ direction = "down" }))
+
+-- Moves windows left/right when in scrolling layout
+hl.bind(mainMod .. " + SHIFT + left", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + SHIFT + right", hl.dsp.layout("swapcol r"))
+
+hl.bind("SUPER + Tab", hl.dsp.focus({ workspace = "previous" }))
 
 -- Example special workspace (scratchpad)
 hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))

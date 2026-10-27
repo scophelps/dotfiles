@@ -1,6 +1,6 @@
---------------------------------
----- WINDOWS AND WORKSPACES ----
---------------------------------
+----------------------
+---- WINDOW RULES ----
+----------------------
 
 hl.window_rule({
 	match = { class = "^(Spotify)$" },
@@ -18,8 +18,7 @@ hl.window_rule({
 	match = {
 		-- Matches all Prism Launcher windows
 		class = "org.prismlauncher.PrismLauncher",
-		-- Excludes the launcher itself and other useful windows
-		title = "negative:^(Prism Launcher|Console).*$",
+		title = "negative:.*",
 	},
 	workspace = "special:loading silent",
 	no_focus = true,
